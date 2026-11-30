@@ -1,5 +1,5 @@
 {
-  "updated": 1796000447,
+  "updated": 1796029198,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a1fd2f53c4437c",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Забавный аксессуар для кота",
       "tags": "для_питомцев",
-      "views": 64,
+      "views": 65,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1fd2f53c4437c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1fd2f53c4437c_1.jpg",
@@ -24,8 +24,8 @@
       ],
       "source": "max",
       "no": 50,
-      "views_week": 44,
-      "views_month": 64
+      "views_week": 1,
+      "views_month": 65
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1fa93248e14ff",
@@ -39,7 +39,7 @@
       "material": "",
       "desc": "Гаджет для ванной",
       "tags": "для_дома",
-      "views": 68,
+      "views": 69,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_0.jpg",
@@ -52,8 +52,8 @@
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_2.jpg"
       ],
-      "views_week": 40,
-      "views_month": 68
+      "views_week": 1,
+      "views_month": 69
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f9c74c373f85",
@@ -78,7 +78,7 @@
       ],
       "source": "max",
       "no": 48,
-      "views_week": 12,
+      "views_week": 0,
       "views_month": 34
     },
     {
@@ -102,7 +102,7 @@
       ],
       "source": "max",
       "no": 47,
-      "views_week": 13,
+      "views_week": 0,
       "views_month": 37
     },
     {
@@ -127,7 +127,7 @@
       ],
       "source": "max",
       "no": 46,
-      "views_week": 12,
+      "views_week": 0,
       "views_month": 35
     },
     {
@@ -150,7 +150,7 @@
       ],
       "source": "max",
       "no": 45,
-      "views_week": 11,
+      "views_week": 0,
       "views_month": 33
     },
     {
@@ -171,7 +171,7 @@
       ],
       "source": "max",
       "no": 44,
-      "views_week": 10,
+      "views_week": 0,
       "views_month": 41
     },
     {
@@ -201,7 +201,7 @@
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_2.jpg",
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_3.jpg"
       ],
-      "views_week": 10,
+      "views_week": 0,
       "views_month": 40
     },
     {
@@ -225,7 +225,7 @@
       ],
       "source": "max",
       "no": 40,
-      "views_week": 10,
+      "views_week": 0,
       "views_month": 32
     },
     {
@@ -249,7 +249,7 @@
       ],
       "source": "max",
       "no": 5,
-      "views_week": 7,
+      "views_week": 0,
       "views_month": 24
     },
     {
@@ -272,7 +272,7 @@
       ],
       "source": "max",
       "no": 6,
-      "views_week": 8,
+      "views_week": 0,
       "views_month": 26
     },
     {
@@ -300,7 +300,7 @@
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_2.jpg"
       ],
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 23
     },
     {
@@ -323,7 +323,7 @@
       ],
       "source": "max",
       "no": 8,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 17
     },
     {
@@ -346,7 +346,7 @@
       ],
       "source": "max",
       "no": 9,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 17
     },
     {
@@ -370,7 +370,7 @@
       ],
       "source": "max",
       "no": 10,
-      "views_week": 5,
+      "views_week": 0,
       "views_month": 13
     },
     {
@@ -393,7 +393,7 @@
       ],
       "source": "max",
       "no": 11,
-      "views_week": 5,
+      "views_week": 0,
       "views_month": 13
     },
     {
@@ -418,7 +418,7 @@
       ],
       "source": "max",
       "no": 42,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 48
     },
     {
@@ -443,7 +443,7 @@
       ],
       "source": "max",
       "no": 43,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 45,
       "sold": 2,
       "sold_month": 2
@@ -466,7 +466,7 @@
       ],
       "source": "max",
       "no": 12,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 16
     },
     {
@@ -490,7 +490,7 @@
       ],
       "source": "max",
       "no": 13,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 15
     },
     {
@@ -514,7 +514,7 @@
       ],
       "source": "max",
       "no": 14,
-      "views_week": 6,
+      "views_week": 0,
       "views_month": 15
     },
     {
@@ -537,7 +537,7 @@
       ],
       "source": "max",
       "no": 15,
-      "views_week": 4,
+      "views_week": 0,
       "views_month": 12
     },
     {
@@ -565,7 +565,7 @@
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_2.jpg"
       ],
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 13
     },
     {
@@ -589,7 +589,7 @@
       ],
       "source": "max",
       "no": 17,
-      "views_week": 4,
+      "views_week": 0,
       "views_month": 12
     },
     {
@@ -612,7 +612,7 @@
       ],
       "source": "max",
       "no": 18,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 10
     },
     {
@@ -638,7 +638,7 @@
         "photos/mid_ffffb8167a965fcf01a1ac1eef987f48_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1ac1eef987f48_1.jpg"
       ],
-      "views_week": 4,
+      "views_week": 0,
       "views_month": 11
     },
     {
@@ -662,7 +662,7 @@
       ],
       "source": "max",
       "no": 20,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 10,
       "sold": 1,
       "sold_month": 1
@@ -688,7 +688,7 @@
       ],
       "source": "max",
       "no": 21,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 10
     },
     {
@@ -712,7 +712,7 @@
       ],
       "source": "max",
       "no": 22,
-      "views_week": 4,
+      "views_week": 0,
       "views_month": 11
     },
     {
@@ -734,7 +734,7 @@
       ],
       "source": "max",
       "no": 23,
-      "views_week": 4,
+      "views_week": 0,
       "views_month": 11
     },
     {
@@ -756,7 +756,7 @@
       ],
       "source": "max",
       "no": 24,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 10,
       "sold": 1,
       "sold_month": 1
@@ -782,7 +782,7 @@
       ],
       "source": "max",
       "no": 25,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 10
     },
     {
@@ -805,7 +805,7 @@
       ],
       "source": "max",
       "no": 26,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 9
     },
     {
@@ -828,7 +828,7 @@
       ],
       "source": "max",
       "no": 27,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 8
     },
     {
@@ -851,7 +851,7 @@
       ],
       "source": "max",
       "no": 28,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 7
     },
     {
@@ -874,7 +874,7 @@
       ],
       "source": "max",
       "no": 29,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 8
     },
     {
@@ -897,7 +897,7 @@
       ],
       "source": "max",
       "no": 30,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 7
     },
     {
@@ -920,7 +920,7 @@
       ],
       "source": "max",
       "no": 31,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 7
     },
     {
@@ -941,7 +941,7 @@
       ],
       "source": "max",
       "no": 32,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 8
     },
     {
@@ -963,7 +963,7 @@
       ],
       "source": "max",
       "no": 33,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 7
     },
     {
@@ -986,7 +986,7 @@
       ],
       "source": "max",
       "no": 34,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 7
     },
     {
@@ -1009,7 +1009,7 @@
       ],
       "source": "max",
       "no": 35,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 6
     },
     {
@@ -1033,7 +1033,7 @@
       ],
       "source": "max",
       "no": 36,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 6
     },
     {
@@ -1055,7 +1055,7 @@
       ],
       "source": "max",
       "no": 37,
-      "views_week": 2,
+      "views_week": 0,
       "views_month": 6,
       "sold": 1,
       "sold_month": 1
@@ -1079,7 +1079,7 @@
       ],
       "source": "max",
       "no": 38,
-      "views_week": 3,
+      "views_week": 0,
       "views_month": 7,
       "sold": 1,
       "sold_month": 1
@@ -1103,7 +1103,7 @@
       ],
       "source": "max",
       "no": 39,
-      "views_week": 5,
+      "views_week": 0,
       "views_month": 11
     },
     {
