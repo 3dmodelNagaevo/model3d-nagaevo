@@ -1,5 +1,5 @@
 {
-  "updated": 1796709525,
+  "updated": 1796734180,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
@@ -13,15 +13,15 @@
       "material": "",
       "desc": "Новогодний паровоз для декора",
       "tags": "фигурки_и_декор",
-      "views": 32,
+      "views": 34,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_1.jpg"
       ],
       "source": "max",
       "no": 51,
-      "views_week": 5,
-      "views_month": 32
+      "views_week": 7,
+      "views_month": 34
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c2105226e8f",
@@ -35,14 +35,14 @@
       "material": "",
       "desc": "Новогодний декор для стола",
       "tags": "фигурки_и_декор",
-      "views": 32,
+      "views": 34,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c2105226e8f_0.jpg"
       ],
       "source": "max",
       "no": 52,
-      "views_week": 5,
-      "views_month": 32
+      "views_week": 7,
+      "views_month": 34
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1fd2f53c4437c",
