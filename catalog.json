@@ -1,6 +1,73 @@
 {
-  "updated": 1796991776,
+  "updated": 1797006926,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
+      "ts": 1797005788390,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJl5ETmBqo",
+      "title": "Шапка деда мороза",
+      "category": "Разное",
+      "price": 190,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Вытягивается и складывается обратно",
+      "tags": "игрушки_и_антистресс",
+      "views": 5,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a265e444e606aa_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a265e444e606aa_1.jpg"
+      ],
+      "source": "max",
+      "no": 53,
+      "views_week": 5,
+      "views_month": 5
+    },
+    {
+      "mid": "mid.ffffb8167a965fcf01a265dfc5d07eb6",
+      "ts": 1797005493712,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJl38XQfrY",
+      "title": "Ёлка",
+      "category": "Разное",
+      "price": 150,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Вытягивается и складывается обратно",
+      "tags": "игрушки_и_антистресс",
+      "views": 7,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_2.jpg"
+      ],
+      "source": "max",
+      "no": 54,
+      "views_week": 7,
+      "views_month": 7
+    },
+    {
+      "mid": "mid.ffffb8167a965fcf01a265de2378039c",
+      "ts": 1797005386616,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJl3iN4A5w",
+      "title": "Мишка с розой",
+      "category": "Фигурки и декор",
+      "price": 400,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Фигурка для декора",
+      "tags": "фигурки_и_декор",
+      "views": 7,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a265de2378039c_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a265de2378039c_1.jpg"
+      ],
+      "source": "max",
+      "no": 55,
+      "views_week": 7,
+      "views_month": 7
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
       "ts": 1796305188233,
