@@ -1,6 +1,28 @@
 {
-  "updated": 1797079537,
+  "updated": 1797092645,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a26b0ee3f37b0e",
+      "ts": 1797092467699,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJrDuPzew4",
+      "title": "Джойстик \"Реактивный пилот\"",
+      "category": "Для геймеров",
+      "price": 900,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Интерактивная игрушка-симулятор",
+      "tags": "игрушки_и_антистресс",
+      "views": 4,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_1.jpg"
+      ],
+      "source": "max",
+      "no": 57,
+      "views_week": 4,
+      "views_month": 4
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a2681665a75a67",
       "ts": 1797042628007,
@@ -13,7 +35,7 @@
       "material": "",
       "desc": "Гибкий антистресс с шипами",
       "tags": "игрушки_и_антистресс",
-      "views": 15,
+      "views": 19,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_1.jpg",
@@ -22,8 +44,8 @@
       ],
       "source": "max",
       "no": 56,
-      "views_week": 15,
-      "views_month": 15
+      "views_week": 19,
+      "views_month": 19
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
@@ -37,15 +59,15 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 19,
+      "views": 20,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_1.jpg"
       ],
       "source": "max",
       "no": 53,
-      "views_week": 19,
-      "views_month": 19
+      "views_week": 20,
+      "views_month": 20
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265dfc5d07eb6",
@@ -59,7 +81,7 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 18,
+      "views": 19,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
@@ -67,8 +89,8 @@
       ],
       "source": "max",
       "no": 54,
-      "views_week": 18,
-      "views_month": 18
+      "views_week": 19,
+      "views_month": 19
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265de2378039c",
@@ -104,15 +126,15 @@
       "material": "",
       "desc": "Новогодний паровоз для декора",
       "tags": "фигурки_и_декор",
-      "views": 57,
+      "views": 58,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_1.jpg"
       ],
       "source": "max",
       "no": 51,
-      "views_week": 30,
-      "views_month": 57
+      "views_week": 31,
+      "views_month": 58
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c2105226e8f",
@@ -126,14 +148,14 @@
       "material": "",
       "desc": "Новогодний декор для стола",
       "tags": "фигурки_и_декор",
-      "views": 55,
+      "views": 56,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c2105226e8f_0.jpg"
       ],
       "source": "max",
       "no": 52,
-      "views_week": 28,
-      "views_month": 55
+      "views_week": 29,
+      "views_month": 56
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1fd2f53c4437c",
@@ -173,7 +195,7 @@
       "material": "",
       "desc": "Гаджет для ванной",
       "tags": "для_дома",
-      "views": 109,
+      "views": 110,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_0.jpg",
@@ -186,8 +208,8 @@
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1fa93248e14ff_2.jpg"
       ],
-      "views_week": 9,
-      "views_month": 34
+      "views_week": 10,
+      "views_month": 35
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f9c74c373f85",
@@ -201,7 +223,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 52,
+      "views": 53,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f9c74c373f85_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f9c74c373f85_1.jpg",
@@ -212,8 +234,8 @@
       ],
       "source": "max",
       "no": 48,
-      "views_week": 5,
-      "views_month": 15
+      "views_week": 6,
+      "views_month": 16
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f8143b3702a2",
@@ -227,7 +249,7 @@
       "material": "",
       "desc": "3x3-50\n5x5-150\n10x10-400",
       "tags": "",
-      "views": 53,
+      "views": 54,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f8143b3702a2_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f8143b3702a2_1.jpg",
@@ -236,8 +258,8 @@
       ],
       "source": "max",
       "no": 47,
-      "views_week": 4,
-      "views_month": 13
+      "views_week": 5,
+      "views_month": 14
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f7f0039d6020",
