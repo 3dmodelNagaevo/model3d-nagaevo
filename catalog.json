@@ -1,6 +1,30 @@
 {
-  "updated": 1797042616,
+  "updated": 1797046364,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a2681665a75a67",
+      "ts": 1797042628007,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJoFmWnWmc",
+      "title": "Шипастый куб \"Тактильный ёж\"",
+      "category": "Игрушки и антистресс",
+      "price": 300,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Гибкий антистресс с шипами",
+      "tags": "игрушки_и_антистресс",
+      "views": 1,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a2681665a75a67_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a2681665a75a67_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a2681665a75a67_2.jpg",
+        "photos/mid_ffffb8167a965fcf01a2681665a75a67_3.jpg"
+      ],
+      "source": "max",
+      "no": 56,
+      "views_week": 1,
+      "views_month": 1
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
       "ts": 1797005788390,
