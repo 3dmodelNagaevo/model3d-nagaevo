@@ -1,5 +1,5 @@
 {
-  "updated": 1797092645,
+  "updated": 1797104679,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a26b0ee3f37b0e",
@@ -13,15 +13,15 @@
       "material": "",
       "desc": "Интерактивная игрушка-симулятор",
       "tags": "игрушки_и_антистресс",
-      "views": 4,
+      "views": 15,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_0.jpg",
         "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_1.jpg"
       ],
       "source": "max",
       "no": 57,
-      "views_week": 4,
-      "views_month": 4
+      "views_week": 15,
+      "views_month": 15
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2681665a75a67",
@@ -35,7 +35,7 @@
       "material": "",
       "desc": "Гибкий антистресс с шипами",
       "tags": "игрушки_и_антистресс",
-      "views": 19,
+      "views": 21,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_1.jpg",
@@ -44,8 +44,8 @@
       ],
       "source": "max",
       "no": 56,
-      "views_week": 19,
-      "views_month": 19
+      "views_week": 21,
+      "views_month": 21
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
@@ -59,15 +59,15 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 20,
+      "views": 23,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_1.jpg"
       ],
       "source": "max",
       "no": 53,
-      "views_week": 20,
-      "views_month": 20
+      "views_week": 23,
+      "views_month": 23
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265dfc5d07eb6",
@@ -81,7 +81,7 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 19,
+      "views": 21,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
@@ -89,8 +89,8 @@
       ],
       "source": "max",
       "no": 54,
-      "views_week": 19,
-      "views_month": 19
+      "views_week": 21,
+      "views_month": 21
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265de2378039c",
@@ -104,15 +104,15 @@
       "material": "",
       "desc": "Фигурка для декора",
       "tags": "фигурки_и_декор",
-      "views": 18,
+      "views": 20,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265de2378039c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265de2378039c_1.jpg"
       ],
       "source": "max",
       "no": 55,
-      "views_week": 18,
-      "views_month": 18
+      "views_week": 20,
+      "views_month": 20
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
@@ -169,7 +169,7 @@
       "material": "",
       "desc": "Забавный аксессуар для кота",
       "tags": "для_питомцев",
-      "views": 112,
+      "views": 113,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1fd2f53c4437c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1fd2f53c4437c_1.jpg",
@@ -180,8 +180,8 @@
       ],
       "source": "max",
       "no": 50,
-      "views_week": 14,
-      "views_month": 41
+      "views_week": 15,
+      "views_month": 42
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1fa93248e14ff",
@@ -321,14 +321,14 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 53,
+      "views": 54,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f40b6473141e_0.jpg"
       ],
       "source": "max",
       "no": 44,
-      "views_week": 1,
-      "views_month": 10
+      "views_week": 2,
+      "views_month": 11
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f3445fed058e",
@@ -342,7 +342,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 54,
+      "views": 55,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_0.jpg",
@@ -357,8 +357,8 @@
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_2.jpg",
         "photos/mid_ffffb8167a965fcf01a1f3445fed058e_3.jpg"
       ],
-      "views_week": 2,
-      "views_month": 12
+      "views_week": 3,
+      "views_month": 13
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f327f4fb2e2a",
@@ -443,7 +443,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 48,
+      "views": 49,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_2.jpg",
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_0.jpg",
@@ -456,8 +456,8 @@
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1eddff0e06f9a_2.jpg"
       ],
-      "views_week": 1,
-      "views_month": 8
+      "views_week": 2,
+      "views_month": 9
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1e9dfcee634e6",
