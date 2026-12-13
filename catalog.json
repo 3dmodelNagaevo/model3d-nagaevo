@@ -1,5 +1,5 @@
 {
-  "updated": 1797136333,
+  "updated": 1797144238,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a26d75879f42d8",
@@ -7,23 +7,24 @@
       "url": "https://max.ru/channel_model3Dnagaevo/AaJtdYefQtg",
       "title": "Гибкий Боинг \"Летающая лапша\"",
       "category": "Разное",
-      "price": 120,
+      "price": 100,
       "size": "По желанию",
       "color": "Согласовывать в ЛС",
       "material": "",
       "desc": "",
       "tags": "игрушки_и_антистресс",
-      "views": 5,
+      "views": 10,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a26d75879f42d8_0.jpg",
         "photos/mid_ffffb8167a965fcf01a26d75879f42d8_1.jpg",
         "photos/mid_ffffb8167a965fcf01a26d75879f42d8_2.jpg",
-        "photos/mid_ffffb8167a965fcf01a26d75879f42d8_3.jpg"
+        "photos/mid_ffffb8167a965fcf01a26d75879f42d8_3.jpg",
+        "photos/mid_ffffb8167a965fcf01a26d75879f42d8_4.jpg"
       ],
       "source": "max",
       "no": 58,
-      "views_week": 5,
-      "views_month": 5
+      "views_week": 10,
+      "views_month": 10
     },
     {
       "mid": "mid.ffffb8167a965fcf01a26b0ee3f37b0e",
@@ -59,7 +60,7 @@
       "material": "",
       "desc": "Гибкий антистресс с шипами",
       "tags": "игрушки_и_антистресс",
-      "views": 21,
+      "views": 22,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_1.jpg",
@@ -68,8 +69,8 @@
       ],
       "source": "max",
       "no": 56,
-      "views_week": 21,
-      "views_month": 21
+      "views_week": 22,
+      "views_month": 22
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
@@ -83,15 +84,15 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 23,
+      "views": 24,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_1.jpg"
       ],
       "source": "max",
       "no": 53,
-      "views_week": 23,
-      "views_month": 23
+      "views_week": 24,
+      "views_month": 24
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265dfc5d07eb6",
@@ -105,7 +106,7 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 21,
+      "views": 22,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
@@ -113,8 +114,8 @@
       ],
       "source": "max",
       "no": 54,
-      "views_week": 21,
-      "views_month": 21
+      "views_week": 22,
+      "views_month": 22
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265de2378039c",
@@ -128,15 +129,15 @@
       "material": "",
       "desc": "Фигурка для декора",
       "tags": "фигурки_и_декор",
-      "views": 20,
+      "views": 21,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265de2378039c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265de2378039c_1.jpg"
       ],
       "source": "max",
       "no": 55,
-      "views_week": 20,
-      "views_month": 20
+      "views_week": 21,
+      "views_month": 21
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
@@ -613,7 +614,7 @@
       "material": "",
       "desc": "Те же 26 тактильных фигурок, только объёмные: бегемот, лошадка, дятел на пеньке, чашка с улыбкой, будильник, горка, гармошка и другие.\nФигурки удобно держать в руках и рассматривать со всех сторон. С ними можно играть в «Чудесный мешочек», составлять предложения и автоматизировать звуки.\nРазмер около 5 см, без острых деталей\nПрочный пластик, приятно трогать\nАртикуляционная гимнастика",
       "tags": "",
-      "views": 53,
+      "views": 54,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1d6cdcfc43767_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1d6cdcfc43767_1.jpg",
@@ -623,8 +624,8 @@
       ],
       "source": "max",
       "no": 43,
-      "views_week": 2,
-      "views_month": 7,
+      "views_week": 3,
+      "views_month": 8,
       "sold": 2,
       "sold_month": 2
     },
@@ -640,14 +641,14 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 50,
+      "views": 51,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1d628adb955c5_0.jpg"
       ],
       "source": "max",
       "no": 12,
-      "views_week": 2,
-      "views_month": 7
+      "views_week": 3,
+      "views_month": 8
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1d4208c993715",
@@ -661,7 +662,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 57,
+      "views": 58,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1d4208c993715_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1d4208c993715_1.jpg",
@@ -670,8 +671,8 @@
       ],
       "source": "max",
       "no": 13,
-      "views_week": 2,
-      "views_month": 6
+      "views_week": 3,
+      "views_month": 7
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1d417282a1817",
@@ -732,7 +733,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 63,
+      "views": 64,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_2.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_0.jpg",
@@ -745,8 +746,8 @@
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_2.jpg"
       ],
-      "views_week": 2,
-      "views_month": 6
+      "views_week": 3,
+      "views_month": 7
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1ca20a89934a4",
@@ -760,7 +761,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 61,
+      "views": 62,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1ca20a89934a4_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca20a89934a4_1.jpg",
@@ -769,8 +770,8 @@
       ],
       "source": "max",
       "no": 17,
-      "views_week": 2,
-      "views_month": 6
+      "views_week": 3,
+      "views_month": 7
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1ca126ffa1663",
@@ -1046,7 +1047,7 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 120,
+      "views": 121,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0c4fa7beb6494_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0c4fa7beb6494_1.jpg",
@@ -1054,8 +1055,8 @@
       ],
       "source": "max",
       "no": 29,
-      "views_week": 1,
-      "views_month": 2
+      "views_week": 2,
+      "views_month": 3
     },
     {
       "mid": "mid.ffffb8167a965fcf01a0bee8a09738c8",
@@ -1069,7 +1070,7 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 135,
+      "views": 136,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0bee8a09738c8_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0bee8a09738c8_1.jpg",
@@ -1077,8 +1078,8 @@
       ],
       "source": "max",
       "no": 30,
-      "views_week": 2,
-      "views_month": 3
+      "views_week": 3,
+      "views_month": 4
     },
     {
       "mid": "mid.ffffb8167a965fcf01a0bec1097269ed",
@@ -1092,7 +1093,7 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 130,
+      "views": 131,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0bec1097269ed_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0bec1097269ed_1.jpg",
@@ -1100,8 +1101,8 @@
       ],
       "source": "max",
       "no": 31,
-      "views_week": 2,
-      "views_month": 3
+      "views_week": 3,
+      "views_month": 4
     },
     {
       "mid": "mid.ffffb8167a965fcf01a0b508d55675d2",
