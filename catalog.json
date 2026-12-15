@@ -1,6 +1,28 @@
 {
-  "updated": 1797347784,
+  "updated": 1797351796,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a27a7bc0577b72",
+      "ts": 1797351260247,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJ6e8BXe3I",
+      "title": "2027 год",
+      "category": "Разное",
+      "price": 150,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Стильное украшение для стола",
+      "tags": "фигурки_и_декор",
+      "views": 3,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_1.jpg"
+      ],
+      "source": "max",
+      "no": 59,
+      "views_week": 3,
+      "views_month": 3
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a26d75879f42d8",
       "ts": 1797132748703,
