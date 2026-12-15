@@ -1,5 +1,5 @@
 {
-  "updated": 1797298409,
+  "updated": 1797324263,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a26d75879f42d8",
@@ -38,15 +38,15 @@
       "material": "",
       "desc": "Интерактивная игрушка-симулятор",
       "tags": "игрушки_и_антистресс",
-      "views": 26,
+      "views": 27,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_0.jpg",
         "photos/mid_ffffb8167a965fcf01a26b0ee3f37b0e_1.jpg"
       ],
       "source": "max",
       "no": 57,
-      "views_week": 3,
-      "views_month": 26
+      "views_week": 4,
+      "views_month": 27
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2681665a75a67",
@@ -60,7 +60,7 @@
       "material": "",
       "desc": "Гибкий антистресс с шипами",
       "tags": "игрушки_и_антистресс",
-      "views": 30,
+      "views": 31,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2681665a75a67_1.jpg",
@@ -69,8 +69,8 @@
       ],
       "source": "max",
       "no": 56,
-      "views_week": 3,
-      "views_month": 30
+      "views_week": 4,
+      "views_month": 31
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265e444e606aa",
@@ -84,15 +84,15 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 28,
+      "views": 29,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265e444e606aa_1.jpg"
       ],
       "source": "max",
       "no": 53,
-      "views_week": 1,
-      "views_month": 28
+      "views_week": 2,
+      "views_month": 29
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265dfc5d07eb6",
@@ -106,7 +106,7 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 28,
+      "views": 29,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
@@ -114,8 +114,8 @@
       ],
       "source": "max",
       "no": 54,
-      "views_week": 0,
-      "views_month": 28
+      "views_week": 1,
+      "views_month": 29
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265de2378039c",
@@ -129,15 +129,15 @@
       "material": "",
       "desc": "Фигурка для декора",
       "tags": "фигурки_и_декор",
-      "views": 28,
+      "views": 29,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265de2378039c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265de2378039c_1.jpg"
       ],
       "source": "max",
       "no": 55,
-      "views_week": 0,
-      "views_month": 28
+      "views_week": 1,
+      "views_month": 29
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
@@ -151,15 +151,15 @@
       "material": "",
       "desc": "Новогодний паровоз для декора",
       "tags": "фигурки_и_декор",
-      "views": 65,
+      "views": 66,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_1.jpg"
       ],
       "source": "max",
       "no": 51,
-      "views_week": 0,
-      "views_month": 65
+      "views_week": 1,
+      "views_month": 66
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c2105226e8f",
