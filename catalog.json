@@ -1,5 +1,5 @@
 {
-  "updated": 1797447789,
+  "updated": 1797459060,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a27ca77b197434",
@@ -38,15 +38,15 @@
       "material": "",
       "desc": "Стильное украшение для стола",
       "tags": "фигурки_и_декор",
-      "views": 19,
+      "views": 20,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_0.jpg",
         "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_1.jpg"
       ],
       "source": "max",
       "no": 59,
-      "views_week": 19,
-      "views_month": 19
+      "views_week": 20,
+      "views_month": 20
     },
     {
       "mid": "mid.ffffb8167a965fcf01a26d75879f42d8",
@@ -468,7 +468,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 63,
+      "views": 64,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1ee23f13b0c61_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1ee23f13b0c61_1.jpg",
@@ -477,8 +477,8 @@
       ],
       "source": "max",
       "no": 5,
-      "views_week": 3,
-      "views_month": 16
+      "views_week": 4,
+      "views_month": 17
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1ede0b6974f3b",
