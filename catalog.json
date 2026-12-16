@@ -1,6 +1,31 @@
 {
-  "updated": 1797387615,
+  "updated": 1797388273,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a27ca77b197434",
+      "ts": 1797387680537,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaJ8p3sZdDQ",
+      "title": "олень \"Вязаный уют\"",
+      "category": "Разное",
+      "price": 200,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Стильный новогодний олень",
+      "tags": "фигурки_и_декор",
+      "views": 5,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a27ca77b197434_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a27ca77b197434_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a27ca77b197434_2.jpg",
+        "photos/mid_ffffb8167a965fcf01a27ca77b197434_3.jpg",
+        "photos/mid_ffffb8167a965fcf01a27ca77b197434_4.jpg"
+      ],
+      "source": "max",
+      "no": 60,
+      "views_week": 5,
+      "views_month": 5
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a27a7bc0577b72",
       "ts": 1797351260247,
