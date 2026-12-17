@@ -1,6 +1,29 @@
 {
-  "updated": 1797508789,
+  "updated": 1797516132,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a2844bebbc1a7c",
+      "ts": 1797515897788,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaKES-u8Gnw",
+      "title": "Вязаный котёнок \"Новогодний мурлыка\"",
+      "category": "Фигурки и декор",
+      "price": 80,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Милый праздничный декор",
+      "tags": "фигурки_и_декор",
+      "views": 2,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a2844bebbc1a7c_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a2844bebbc1a7c_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a2844bebbc1a7c_2.jpg"
+      ],
+      "source": "max",
+      "no": 61,
+      "views_week": 2,
+      "views_month": 2
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a27ca77b197434",
       "ts": 1797387680537,
