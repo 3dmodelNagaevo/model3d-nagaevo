@@ -1,6 +1,29 @@
 {
-  "updated": 1797555623,
+  "updated": 1797556661,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a286aa3ad70a0a",
+      "ts": 1797555632855,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaKGqjrXCgo",
+      "title": "Снеговик \"Вязаный уют\"",
+      "category": "Фигурки и декор",
+      "price": 320,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Милый новогодний декор",
+      "tags": "фигурки_и_декор",
+      "views": 3,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_2.jpg"
+      ],
+      "source": "max",
+      "no": 62,
+      "views_week": 3,
+      "views_month": 3
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a2844bebbc1a7c",
       "ts": 1797515897788,
