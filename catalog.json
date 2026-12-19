@@ -1,6 +1,27 @@
 {
-  "updated": 1797691290,
+  "updated": 1797694017,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
+      "ts": 1797693170377,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaKO3OLJUyo",
+      "title": "Органайзер \"Японский минимализм\"",
+      "category": "Для дома",
+      "price": 200,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Стильный стакан для ванной",
+      "tags": "для_дома",
+      "views": 5,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
+      ],
+      "source": "max",
+      "no": 64,
+      "views_week": 5,
+      "views_month": 5
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
       "ts": 1797682789354,
