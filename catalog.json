@@ -1,5 +1,5 @@
 {
-  "updated": 1797742320,
+  "updated": 1797762536,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 4,
+      "views": 10,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -26,8 +26,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 4,
-      "views_month": 4
+      "views_week": 10,
+      "views_month": 10
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -176,7 +176,7 @@
       "material": "",
       "desc": "",
       "tags": "игрушки_и_антистресс",
-      "views": 53,
+      "views": 54,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a26d75879f42d8_0.jpg",
         "photos/mid_ffffb8167a965fcf01a26d75879f42d8_1.jpg",
@@ -186,8 +186,8 @@
       ],
       "source": "max",
       "no": 58,
-      "views_week": 30,
-      "views_month": 53
+      "views_week": 31,
+      "views_month": 54
     },
     {
       "mid": "mid.ffffb8167a965fcf01a26b0ee3f37b0e",
@@ -486,7 +486,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 49,
+      "views": 50,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f7c59bca0534_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f7c59bca0534_1.jpg",
@@ -494,8 +494,8 @@
       ],
       "source": "max",
       "no": 45,
-      "views_week": 3,
-      "views_month": 14
+      "views_week": 4,
+      "views_month": 15
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f40b6473141e",
@@ -509,14 +509,14 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 60,
+      "views": 61,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f40b6473141e_0.jpg"
       ],
       "source": "max",
       "no": 44,
-      "views_week": 4,
-      "views_month": 17
+      "views_week": 5,
+      "views_month": 18
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f3445fed058e",
@@ -872,7 +872,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 56,
+      "views": 57,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1d410f13914a8_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1d410f13914a8_1.jpg",
@@ -880,8 +880,8 @@
       ],
       "source": "max",
       "no": 15,
-      "views_week": 3,
-      "views_month": 9
+      "views_week": 4,
+      "views_month": 10
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1ca2eeb040b15",
@@ -895,7 +895,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 67,
+      "views": 68,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_2.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_0.jpg",
@@ -908,8 +908,8 @@
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_1.jpg",
         "photos/mid_ffffb8167a965fcf01a1ca2eeb040b15_2.jpg"
       ],
-      "views_week": 3,
-      "views_month": 10
+      "views_week": 4,
+      "views_month": 11
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1ca20a89934a4",
@@ -1412,15 +1412,15 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 111,
+      "views": 112,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0b36e304e0f20_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0b36e304e0f20_1.jpg"
       ],
       "source": "max",
       "no": 38,
-      "views_week": 1,
-      "views_month": 6,
+      "views_week": 2,
+      "views_month": 7,
       "sold": 1
     },
     {
@@ -1435,15 +1435,15 @@
       "material": "PLA",
       "desc": "(Цвет согласовывать в ЛС)",
       "tags": "",
-      "views": 113,
+      "views": 114,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0b33c282831bb_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0b33c282831bb_1.jpg"
       ],
       "source": "max",
       "no": 39,
-      "views_week": 1,
-      "views_month": 5
+      "views_week": 2,
+      "views_month": 6
     },
     {
       "no": 3,
