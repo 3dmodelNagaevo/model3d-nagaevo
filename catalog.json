@@ -1,5 +1,5 @@
 {
-  "updated": 1797795498,
+  "updated": 1797806939,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 15,
+      "views": 16,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -26,8 +26,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 15,
-      "views_month": 15
+      "views_week": 16,
+      "views_month": 16
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -41,14 +41,14 @@
       "material": "",
       "desc": "Стильный стакан для ванной",
       "tags": "для_дома",
-      "views": 20,
+      "views": 21,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
       ],
       "source": "max",
       "no": 64,
-      "views_week": 20,
-      "views_month": 20
+      "views_week": 21,
+      "views_month": 21
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
@@ -269,7 +269,7 @@
       "material": "",
       "desc": "Вытягивается и складывается обратно",
       "tags": "игрушки_и_антистресс",
-      "views": 39,
+      "views": 40,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265dfc5d07eb6_1.jpg",
@@ -277,8 +277,8 @@
       ],
       "source": "max",
       "no": 54,
-      "views_week": 11,
-      "views_month": 39
+      "views_week": 12,
+      "views_month": 40
     },
     {
       "mid": "mid.ffffb8167a965fcf01a265de2378039c",
@@ -292,15 +292,15 @@
       "material": "",
       "desc": "Фигурка для декора",
       "tags": "фигурки_и_декор",
-      "views": 37,
+      "views": 38,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a265de2378039c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a265de2378039c_1.jpg"
       ],
       "source": "max",
       "no": 55,
-      "views_week": 9,
-      "views_month": 37
+      "views_week": 10,
+      "views_month": 38
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c21f58914e6",
@@ -314,15 +314,15 @@
       "material": "",
       "desc": "Новогодний паровоз для декора",
       "tags": "фигурки_и_декор",
-      "views": 72,
+      "views": 73,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_0.jpg",
         "photos/mid_ffffb8167a965fcf01a23c21f58914e6_1.jpg"
       ],
       "source": "max",
       "no": 51,
-      "views_week": 7,
-      "views_month": 72
+      "views_week": 8,
+      "views_month": 73
     },
     {
       "mid": "mid.ffffb8167a965fcf01a23c2105226e8f",
