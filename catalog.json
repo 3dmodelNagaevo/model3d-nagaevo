@@ -1,6 +1,34 @@
 {
-  "updated": 1797725295,
+  "updated": 1797742320,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
+      "ts": 1797740734017,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaKRsqZBfg0",
+      "title": "Держатель щёток \"Чистая улыбка\"",
+      "category": "Для дома",
+      "price": 200,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Стильный органайзер для ванной",
+      "tags": "для_дома",
+      "views": 4,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_2.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_3.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_4.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_5.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_6.jpg",
+        "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_7.jpg"
+      ],
+      "source": "max",
+      "no": 65,
+      "views_week": 4,
+      "views_month": 4
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
       "ts": 1797693170377,
