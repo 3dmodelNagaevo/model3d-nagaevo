@@ -1,5 +1,5 @@
 {
-  "updated": 1797939868,
+  "updated": 1797963546,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 27,
+      "views": 29,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -26,8 +26,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 11,
-      "views_month": 27
+      "views_week": 13,
+      "views_month": 29
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -41,14 +41,14 @@
       "material": "",
       "desc": "Стильный стакан для ванной",
       "tags": "для_дома",
-      "views": 29,
+      "views": 31,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
       ],
       "source": "max",
       "no": 64,
-      "views_week": 8,
-      "views_month": 29
+      "views_week": 10,
+      "views_month": 31
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
@@ -62,14 +62,14 @@
       "material": "",
       "desc": "Стильный новогодний декор",
       "tags": "фигурки_и_декор",
-      "views": 24,
+      "views": 25,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28e3e7bea796c_0.jpg"
       ],
       "source": "max",
       "no": 63,
-      "views_week": 3,
-      "views_month": 24
+      "views_week": 4,
+      "views_month": 25
     },
     {
       "mid": "mid.ffffb8167a965fcf01a286aa3ad70a0a",
@@ -83,7 +83,7 @@
       "material": "",
       "desc": "Милый новогодний декор",
       "tags": "фигурки_и_декор",
-      "views": 35,
+      "views": 36,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_0.jpg",
         "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_1.jpg",
@@ -91,8 +91,8 @@
       ],
       "source": "max",
       "no": 62,
-      "views_week": 2,
-      "views_month": 35
+      "views_week": 3,
+      "views_month": 36
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2844bebbc1a7c",
@@ -1021,7 +1021,7 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 98,
+      "views": 99,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a16491c9475fd4_0.jpg",
         "photos/mid_ffffb8167a965fcf01a16491c9475fd4_1.jpg",
@@ -1030,8 +1030,8 @@
       ],
       "source": "max",
       "no": 21,
-      "views_week": 0,
-      "views_month": 6
+      "views_week": 1,
+      "views_month": 7
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1648be4896b5e",
@@ -1045,7 +1045,7 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 86,
+      "views": 87,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1648be4896b5e_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1648be4896b5e_1.jpg",
@@ -1054,8 +1054,8 @@
       ],
       "source": "max",
       "no": 22,
-      "views_week": 0,
-      "views_month": 6
+      "views_week": 1,
+      "views_month": 7
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1648794fa1955",
@@ -1069,15 +1069,15 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 85,
+      "views": 86,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1648794fa1955_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1648794fa1955_1.jpg"
       ],
       "source": "max",
       "no": 23,
-      "views_week": 0,
-      "views_month": 5
+      "views_week": 1,
+      "views_month": 6
     },
     {
       "mid": "mid.ffffb8167a965fcf01a0d452da8b5600",
@@ -1091,15 +1091,15 @@
       "material": "PLA",
       "desc": "",
       "tags": "",
-      "views": 234,
+      "views": 235,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a0d452da8b5600_0.jpg",
         "photos/mid_ffffb8167a965fcf01a0d452da8b5600_1.jpg"
       ],
       "source": "max",
       "no": 24,
-      "views_week": 0,
-      "views_month": 5,
+      "views_week": 1,
+      "views_month": 6,
       "sold": 1
     },
     {
