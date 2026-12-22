@@ -1,5 +1,5 @@
 {
-  "updated": 1797896447,
+  "updated": 1797939868,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 23,
+      "views": 27,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -26,8 +26,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 7,
-      "views_month": 23
+      "views_week": 11,
+      "views_month": 27
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -41,14 +41,14 @@
       "material": "",
       "desc": "Стильный стакан для ванной",
       "tags": "для_дома",
-      "views": 26,
+      "views": 29,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
       ],
       "source": "max",
       "no": 64,
-      "views_week": 5,
-      "views_month": 26
+      "views_week": 8,
+      "views_month": 29
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
