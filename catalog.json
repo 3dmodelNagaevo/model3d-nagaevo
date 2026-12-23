@@ -1,6 +1,31 @@
 {
-  "updated": 1798047289,
+  "updated": 1798049390,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a2a41211a15dce",
+      "ts": 1798048977313,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaKkEhGhXc4",
+      "title": "Подставка для книг",
+      "category": "Для дома",
+      "price": 2000,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "",
+      "tags": "для_дома",
+      "views": 2,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a2a41211a15dce_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a2a41211a15dce_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a2a41211a15dce_2.jpg",
+        "photos/mid_ffffb8167a965fcf01a2a41211a15dce_3.jpg",
+        "photos/mid_ffffb8167a965fcf01a2a41211a15dce_4.jpg"
+      ],
+      "source": "max",
+      "no": 66,
+      "views_week": 2,
+      "views_month": 2
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
       "ts": 1797740734017,
