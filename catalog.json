@@ -1,6 +1,33 @@
 {
-  "updated": 1798357651,
+  "updated": 1798383105,
   "items": [
+    {
+      "mid": "mid.ffffb8167a965fcf01a2b6d0ff9f1976",
+      "ts": 1798363479967,
+      "url": "https://max.ru/channel_model3Dnagaevo/AaK20P-fGXY",
+      "title": "Porsche 911 GT3 RS \"Гаражная гордость\"",
+      "category": "Авто",
+      "price": 900,
+      "size": "По желанию",
+      "color": "Согласовывать в ЛС",
+      "material": "",
+      "desc": "Детализированная модель под чехлом",
+      "tags": "авто",
+      "views": 14,
+      "photos": [
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_0.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_1.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_2.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_3.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_4.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_5.jpg",
+        "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_6.jpg"
+      ],
+      "source": "max",
+      "no": 68,
+      "views_week": 14,
+      "views_month": 14
+    },
     {
       "mid": "mid.ffffb8167a965fcf01a2a64c015c3c2b",
       "ts": 1798086328668,
@@ -13,7 +40,7 @@
       "material": "",
       "desc": "Милый органайзер для мелочей",
       "tags": "фигурки_и_декор",
-      "views": 31,
+      "views": 39,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_1.jpg",
@@ -23,8 +50,8 @@
       ],
       "source": "max",
       "no": 67,
-      "views_week": 31,
-      "views_month": 31
+      "views_week": 39,
+      "views_month": 39
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a41211a15dce",
@@ -38,7 +65,7 @@
       "material": "",
       "desc": "",
       "tags": "для_дома",
-      "views": 30,
+      "views": 33,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_1.jpg",
@@ -48,8 +75,8 @@
       ],
       "source": "max",
       "no": 66,
-      "views_week": 30,
-      "views_month": 30
+      "views_week": 33,
+      "views_month": 33
     },
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -63,7 +90,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 48,
+      "views": 50,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -76,8 +103,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 32,
-      "views_month": 48
+      "views_week": 34,
+      "views_month": 50
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -91,14 +118,14 @@
       "material": "",
       "desc": "Стильный стакан для ванной",
       "tags": "для_дома",
-      "views": 46,
+      "views": 47,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
       ],
       "source": "max",
       "no": 64,
-      "views_week": 25,
-      "views_month": 46
+      "views_week": 26,
+      "views_month": 47
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
@@ -112,14 +139,14 @@
       "material": "",
       "desc": "Стильный новогодний декор",
       "tags": "фигурки_и_декор",
-      "views": 35,
+      "views": 37,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28e3e7bea796c_0.jpg"
       ],
       "source": "max",
       "no": 63,
-      "views_week": 14,
-      "views_month": 35
+      "views_week": 16,
+      "views_month": 37
     },
     {
       "mid": "mid.ffffb8167a965fcf01a286aa3ad70a0a",
@@ -461,7 +488,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 60,
+      "views": 61,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f9c74c373f85_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f9c74c373f85_1.jpg",
@@ -472,8 +499,8 @@
       ],
       "source": "max",
       "no": 48,
-      "views_week": 3,
-      "views_month": 23
+      "views_week": 4,
+      "views_month": 24
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f8143b3702a2",
@@ -487,7 +514,7 @@
       "material": "",
       "desc": "3x3-50\n5x5-150\n10x10-400",
       "tags": "",
-      "views": 61,
+      "views": 63,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f8143b3702a2_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f8143b3702a2_1.jpg",
@@ -496,8 +523,8 @@
       ],
       "source": "max",
       "no": 47,
-      "views_week": 3,
-      "views_month": 21
+      "views_week": 5,
+      "views_month": 23
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f7f0039d6020",
@@ -511,7 +538,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 56,
+      "views": 58,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1f7f0039d6020_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1f7f0039d6020_1.jpg",
@@ -521,8 +548,8 @@
       ],
       "source": "max",
       "no": 46,
-      "views_week": 4,
-      "views_month": 19
+      "views_week": 6,
+      "views_month": 21
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1f7c59bca0534",
@@ -898,7 +925,7 @@
       "material": "",
       "desc": "",
       "tags": "",
-      "views": 56,
+      "views": 57,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a1d417282a1817_0.jpg",
         "photos/mid_ffffb8167a965fcf01a1d417282a1817_1.jpg",
@@ -907,8 +934,8 @@
       ],
       "source": "max",
       "no": 14,
-      "views_week": 1,
-      "views_month": 8
+      "views_week": 2,
+      "views_month": 9
     },
     {
       "mid": "mid.ffffb8167a965fcf01a1d410f13914a8",
