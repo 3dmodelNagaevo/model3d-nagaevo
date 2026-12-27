@@ -1,5 +1,5 @@
 {
-  "updated": 1798398898,
+  "updated": 1798412133,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a2b6d0ff9f1976",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Детализированная модель под чехлом",
       "tags": "авто",
-      "views": 15,
+      "views": 16,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_1.jpg",
@@ -25,8 +25,8 @@
       ],
       "source": "max",
       "no": 68,
-      "views_week": 15,
-      "views_month": 15
+      "views_week": 16,
+      "views_month": 16
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a64c015c3c2b",
@@ -40,7 +40,7 @@
       "material": "",
       "desc": "Милый органайзер для мелочей",
       "tags": "фигурки_и_декор",
-      "views": 40,
+      "views": 41,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_1.jpg",
@@ -50,8 +50,8 @@
       ],
       "source": "max",
       "no": 67,
-      "views_week": 40,
-      "views_month": 40
+      "views_week": 41,
+      "views_month": 41
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a41211a15dce",
