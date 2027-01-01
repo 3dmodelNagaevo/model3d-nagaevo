@@ -1,5 +1,5 @@
 {
-  "updated": 1798798885,
+  "updated": 1798827682,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a2b6d0ff9f1976",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Детализированная модель под чехлом",
       "tags": "авто",
-      "views": 31,
+      "views": 33,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_1.jpg",
@@ -25,8 +25,8 @@
       ],
       "source": "max",
       "no": 68,
-      "views_week": 13,
-      "views_month": 2
+      "views_week": 15,
+      "views_month": 4
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a64c015c3c2b",
@@ -40,7 +40,7 @@
       "material": "",
       "desc": "Милый органайзер для мелочей",
       "tags": "фигурки_и_декор",
-      "views": 53,
+      "views": 55,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_1.jpg",
@@ -50,8 +50,8 @@
       ],
       "source": "max",
       "no": 67,
-      "views_week": 11,
-      "views_month": 2
+      "views_week": 13,
+      "views_month": 4
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a41211a15dce",
@@ -65,7 +65,7 @@
       "material": "",
       "desc": "",
       "tags": "для_дома",
-      "views": 36,
+      "views": 37,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_1.jpg",
@@ -75,8 +75,8 @@
       ],
       "source": "max",
       "no": 66,
-      "views_week": 2,
-      "views_month": 1
+      "views_week": 3,
+      "views_month": 2
     },
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
