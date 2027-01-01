@@ -1,5 +1,5 @@
 {
-  "updated": 1798771901,
+  "updated": 1798798885,
   "items": [
     {
       "mid": "mid.ffffb8167a965fcf01a2b6d0ff9f1976",
@@ -13,7 +13,7 @@
       "material": "",
       "desc": "Детализированная модель под чехлом",
       "tags": "авто",
-      "views": 30,
+      "views": 31,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2b6d0ff9f1976_1.jpg",
@@ -25,8 +25,8 @@
       ],
       "source": "max",
       "no": 68,
-      "views_week": 12,
-      "views_month": 1
+      "views_week": 13,
+      "views_month": 2
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a64c015c3c2b",
@@ -40,7 +40,7 @@
       "material": "",
       "desc": "Милый органайзер для мелочей",
       "tags": "фигурки_и_декор",
-      "views": 52,
+      "views": 53,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a64c015c3c2b_1.jpg",
@@ -50,8 +50,8 @@
       ],
       "source": "max",
       "no": 67,
-      "views_week": 10,
-      "views_month": 1
+      "views_week": 11,
+      "views_month": 2
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2a41211a15dce",
@@ -65,7 +65,7 @@
       "material": "",
       "desc": "",
       "tags": "для_дома",
-      "views": 35,
+      "views": 36,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2a41211a15dce_1.jpg",
@@ -75,8 +75,8 @@
       ],
       "source": "max",
       "no": 66,
-      "views_week": 1,
-      "views_month": 0
+      "views_week": 2,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a291b2a6417e0d",
@@ -90,7 +90,7 @@
       "material": "",
       "desc": "Стильный органайзер для ванной",
       "tags": "для_дома",
-      "views": 52,
+      "views": 53,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_0.jpg",
         "photos/mid_ffffb8167a965fcf01a291b2a6417e0d_1.jpg",
@@ -103,8 +103,8 @@
       ],
       "source": "max",
       "no": 65,
-      "views_week": 1,
-      "views_month": 0
+      "views_week": 2,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28edce2c9532a",
@@ -118,14 +118,14 @@
       "material": "",
       "desc": "Стильный стакан для ванной",
       "tags": "для_дома",
-      "views": 47,
+      "views": 48,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28edce2c9532a_0.jpg"
       ],
       "source": "max",
       "no": 64,
-      "views_week": 0,
-      "views_month": 0
+      "views_week": 1,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a28e3e7bea796c",
@@ -139,14 +139,14 @@
       "material": "",
       "desc": "Стильный новогодний декор",
       "tags": "фигурки_и_декор",
-      "views": 38,
+      "views": 39,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a28e3e7bea796c_0.jpg"
       ],
       "source": "max",
       "no": 63,
-      "views_week": 1,
-      "views_month": 0
+      "views_week": 2,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a286aa3ad70a0a",
@@ -160,7 +160,7 @@
       "material": "",
       "desc": "Милый новогодний декор",
       "tags": "фигурки_и_декор",
-      "views": 45,
+      "views": 46,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_0.jpg",
         "photos/mid_ffffb8167a965fcf01a286aa3ad70a0a_1.jpg",
@@ -168,8 +168,8 @@
       ],
       "source": "max",
       "no": 62,
-      "views_week": 1,
-      "views_month": 0
+      "views_week": 2,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a2844bebbc1a7c",
@@ -183,7 +183,7 @@
       "material": "",
       "desc": "Милый праздничный декор",
       "tags": "фигурки_и_декор",
-      "views": 37,
+      "views": 38,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a2844bebbc1a7c_0.jpg",
         "photos/mid_ffffb8167a965fcf01a2844bebbc1a7c_1.jpg",
@@ -191,8 +191,8 @@
       ],
       "source": "max",
       "no": 61,
-      "views_week": 1,
-      "views_month": 0
+      "views_week": 2,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a27ca77b197434",
@@ -206,7 +206,7 @@
       "material": "",
       "desc": "Стильный новогодний олень",
       "tags": "фигурки_и_декор",
-      "views": 42,
+      "views": 43,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a27ca77b197434_0.jpg",
         "photos/mid_ffffb8167a965fcf01a27ca77b197434_1.jpg",
@@ -216,8 +216,8 @@
       ],
       "source": "max",
       "no": 60,
-      "views_week": 0,
-      "views_month": 0
+      "views_week": 1,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a27a7bc0577b72",
@@ -231,15 +231,15 @@
       "material": "",
       "desc": "Стильное украшение для стола",
       "tags": "фигурки_и_декор",
-      "views": 40,
+      "views": 41,
       "photos": [
         "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_0.jpg",
         "photos/mid_ffffb8167a965fcf01a27a7bc0577b72_1.jpg"
       ],
       "source": "max",
       "no": 59,
-      "views_week": 0,
-      "views_month": 0
+      "views_week": 1,
+      "views_month": 1
     },
     {
       "mid": "mid.ffffb8167a965fcf01a26d75879f42d8",
